@@ -20,3 +20,112 @@ img {
 }
 
 /* Tu código va aquí */
+
+/*Cuerpo*/
+body {
+  font-size: 1.2rem;
+  background-image: url('../img/background.jpg');
+  position: center;
+  background-attachment: fixed;
+}
+
+/*encabezado*/
+.navbar {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+}
+
+.contenedor {
+  margin: auto; 
+  width:140rem ;
+}
+
+.texto-principal {
+  color: white;
+  text-decoration: none;
+  font-size: 4.5rem;
+  font-weight: bold;
+}
+
+.navbar-items {
+  display: flex;
+}
+
+.navbar-items a {
+  color: white;
+  text-decoration: none;
+  font-size: 2rem;
+  margin-left: 4rem;
+  padding:2rem ;
+}
+
+.navbar-items li {
+  list-style: none;
+}
+
+/*Productos*/
+
+.productos {
+  display: flex;
+  background-color: white;
+  padding: 2rem 4rem;
+  
+}
+
+.titulo-nuestros-productos {
+  text-align: center;
+}
+
+.card-productos {
+  display: flex;
+  justify-content: space-around;
+}
+
+.card {
+  display: flex;
+  flex-basis: 25%;
+  flex-direction: column;
+  justify-content: space-around;
+  margin: 0.5rem;
+}
+
+.card img {
+  height: 30rem;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 1rem;
+}
+
+.mis-productos {
+  flex-basis: 70%;
+}
+
+/*mas vendidos*/
+.mas-vendidos {
+  flex-basis: 30%;
+}
+
+.listado-vendido li {
+  display: flex;
+  align-items: center;
+  padding: 2rem 4rem;
+  border-bottom: solid #ddd;
+}
+
+.listado-vendido li img {
+  width: 5rem;
+  height: 7rem;
+  margin-right: 2rem ;
+  border: #ccc;
+  object-fit: cover;
+}
+
+span {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/*blog*/
